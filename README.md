@@ -279,7 +279,7 @@ MIT License
 ## 📧 联系方式
 
 - GitHub Issues：提交问题或建议
-- Twitter：@your-handle（可选）
+- yitaogo@qq.com
 
 ---
 
